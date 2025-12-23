@@ -22,3 +22,11 @@ This project collects and analyzes live job market data to understand demand for
 - Web scraping from real job portals
 - Database integration
 - Interactive dashboard
+
+## Visual Insights
+
+### Job Role Demand
+![Job Role Demand](images/job_roles.png)
+
+### Skills Demand
+![Skills Demand](images/skills_demand.png)
